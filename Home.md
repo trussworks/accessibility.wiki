@@ -5,4 +5,4 @@ You can use this wiki to find tips and recommendations on how to make your websi
 
 ## Topics
 [Form validation](https://github.com/trussworks/accessibility/wiki/Form-validation)
-This includes when to validate, and making error messages accessible. 
+</br>This includes when to validate, and making error messages accessible. 
