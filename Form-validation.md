@@ -58,7 +58,7 @@ An error summary provides a list of all the errors in the form at the top of the
 It's a summary, you know all of the errors you have at a certain point in time. For users, it’s one place to see all the errors. For development, it’s a clear ordered list in one spot.
 
 #### How it works
-- programmatic focus should shift to the list.
+- Upon validation, programmatic focus should shift to the summary at the top of the page and announce.
 - there should be visual indication that focus has shifted (e.g. scroll to the error summary, keep the outline on focused elements, etc).
 - use of role=“alert” might be helpful to ensure the contents of the error summary are read. It’s also worth looking into aria-polite to structure priority.
 - error messages should ideally be buttons/link so that clicking on the message will shift focus to and scroll to the affected field.
@@ -76,4 +76,12 @@ Inline errors show error messages in context of the field. This is beneficial as
 - The error message and the field in error should be read out to screen reader users.
 
 ### Combination of summary and inline
+The recommended approach is to combine the summary and inline errors. This creates an accessible experience where screen reader users can scan the list of errors, jump back and forth between the error summary and the field in error. 
+
+
+#### How it works
+- Upon validation, programmatic focus should shift to the summary at the top of the page and announce.
+- User can tab onto an error message from the list. 
+- Upon activating the link, the scroll position shifts and moves focus down to the field in question. 
+- As a part of receiving focus, the inline error message reads out.
 
