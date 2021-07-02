@@ -47,8 +47,33 @@ When considering error messages, think about how you group your form fields base
 Two of the more common ways to let a user know a field has errors:
 * Error Summary
 * Inline Errors
-* A combination of summary and inline
+* Combination of summary and inline
 
 **Consider using a combination of summary and inline messages. This gives the most accessible experience for users.**
 
-### A combination of summary and inline
+### Error summary
+An error summary provides a list of all the errors in the form at the top of the page. When validation errors have been discovered, the error summary list should display (usually at the top, but it can be anywhere).
+
+#### Why
+It's a summary, you know all of the errors you have at a certain point in time. For users, it’s one place to see all the errors. For development, it’s a clear ordered list in one spot.
+
+#### How it works
+- programmatic focus should shift to the list.
+- there should be visual indication that focus has shifted (e.g. scroll to the error summary, keep the outline on focused elements, etc).
+- use of role=“alert” might be helpful to ensure the contents of the error summary are read. It’s also worth looking into aria-polite to structure priority.
+- error messages should ideally be buttons/link so that clicking on the message will shift focus to and scroll to the affected field.
+
+
+### Combination
+Inline errors show error messages in context of the field. This is beneficial as users can immediately address the issue.
+
+#### Why
+- You have immediate context of what you are fixing
+- Provides continuity of error context. Going from summary to a field you might forget
+
+#### How it works
+- Upon validation, programmatic focus should shift to the first field in error.
+- The error message and the field in error should be read out to screen reader users.
+
+### Combination of summary and inline
+
