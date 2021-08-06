@@ -64,7 +64,7 @@ It's a summary, you know all of the errors you have at a certain point in time. 
 - error messages should ideally be buttons/link so that clicking on the message will shift focus to and scroll to the affected field.
 
 
-### Combination
+### Inline
 Inline errors show error messages in context of the field. This is beneficial as users can immediately address the issue.
 
 #### Why
