@@ -13,8 +13,8 @@ Each semantic HTML tab should have `role=tab`. The tabs are nested in a list wit
 ## Recommendations
 
 * Ensure your tabs are announced as such. They are not a plain list.
-* Tabs can be navigated with arrow keys (left -right) (WCAG example,  MDN docs)
-* Tabs can be activated either manually (space or enter) or automatically (arrow keys) (W3 example)
+* Tabs can be navigated with arrow keys (left -right) ([WCAG example](https://www.w3.org/TR/wai-aria-practices/examples/tabs/tabs-2/tabs.html),  [MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/Tab_Role#keyboard_interaction))
+* Tabs can be activated either manually (space or enter) or automatically (arrow keys) ([W3 example](https://www.w3.org/TR/wai-aria-practices-1.1/examples/tabs/tabs-1/tabs.html))
 * Using the tab key should focus content within the tab panel
 * Shift+tab should return the user to the tab list
 * The tabs should have separate styles for focused and selected. 
@@ -22,7 +22,7 @@ Each semantic HTML tab should have `role=tab`. The tabs are nested in a list wit
 * Use `aria-selected` for currently active tab (an element with role=tab)
 * Use `hidden` attribute for tabpanel content that is not associated with active tab
 * Consider using `<section />` for your tab panel element. 
-* Consider using  button elements for your `role=tab` element (MDN docs)
+* Consider using  button elements for your `role=tab` element ([MDN docs](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/Tab_Role))
 * Ensure your tabs display content already on the same page.
 * Highlight the currently selected tab. Make sure that the highlighting is prominent enough so people can tell which tab is selected.
 * The unselected tabs should be clearly visible and readable.
