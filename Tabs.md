@@ -29,6 +29,8 @@ Each semantic HTML tab should have `role=tab`. The tabs are nested in a list wit
 * Write short labels and do not use ALL CAPS
 * Keep tabs to one row and connect them to the corresponding tab panel visually.
 
+![image showing how accessible table navigation works using a keyboard to arrow between tabs and tab to enter the content panel](https://github.com/trussworks/accessibility/blob/master/imgs/tab_flow.png)
+
 ## What to watch out for
 
 Tab designs often prioritize the desktop interface. Make sure you think about a mobile.
@@ -38,10 +40,12 @@ Where there are very many tabs or the number of tabs are an unknown quantity, an
 
 ## Semantic tabs vs. tab navigation
 
-You might not need semantic tabs. If there is a need to navigate to different pages or have separate urls associated with each tab, then the application likely requires a sub navigation styled as a tabbed interface instead.
-As a reminder, navigation is a list of links, nested in <nav>. These can be styled to look like tabs.  Github and Wikipedia UI is a good example of this.
+* You might not need semantic tabs. If there is a need to navigate to different pages or have separate urls associated with each tab, then the application likely requires a sub navigation styled as a tabbed interface instead.
+    * As a reminder, navigation is a list of links, nested in <nav>. These can be styled to look like tabs.  Github and Wikipedia UI is a good example of this.
 
-Single page applications have a trickier time with horizontal navigation because the page title may not change from page to page. Using aria you can compensate by announcing the new tab state that you’re on.
+![image of github tabbed navigation](https://github.com/trussworks/accessibility/blob/master/imgs/github_nav.png)
+
+* Single page applications have a trickier time with horizontal navigation because the page title may not change from page to page. Using aria you can compensate by announcing the new tab state that you’re on.
 
 ## Projects that use tabs
 
