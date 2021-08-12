@@ -5,4 +5,8 @@ You can use this wiki to find tips and recommendations on how to make your websi
 
 ## Topics
 [Form validation](https://github.com/trussworks/accessibility/wiki/Form-validation)
-<br/>This includes when to validate and making error messages accessible. 
+<br/>This includes when to validate and making error messages accessible.
+
+[Tabs](https://github.com/trussworks/accessibility/wiki/Tabs)
+<br/>This includes how to make semantic and navigational tabs accessible.
+ 
