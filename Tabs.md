@@ -1,5 +1,3 @@
-# Tabs
-
 Tabs are a common UI pattern for organizing information in conditionally displayed sections on the same page. However, their use is often a bit confused, particularly since  the visual design of tabs can lead to misplaced expectations of their behavior.
 
 **Basic definition**
