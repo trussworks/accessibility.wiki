@@ -36,7 +36,7 @@ It is best practice to shift from a table layout to a stacked card layout. Adria
 ### Nested tables
 Avoid nested tables if you can. Whilst they help present information in a contained manner, they are not entirely accessible. Screen readers are often thrown off and don’t convey context correctly. 
 
-/Users/saimohan/Desktop/Screenshot 2021-10-22 at 4.00.21 PM.png
+[insert image from WebAIM]
 
 For example, for a screenreader to read ‘BIS 3330’, it would convey all the nesting rows and columns before reaching the actual cell value.
 
