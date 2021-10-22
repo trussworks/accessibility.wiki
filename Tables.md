@@ -22,7 +22,7 @@ Not all screen readers support `aria-sort`, but a sorting button label of "sort 
 If you are using icons to represent sorting status, use an SVG. SVGs scale without degradation for users who use zoom in. They also respect native contrast settings.
 
 ## When to use a table semantically vs other options
-Don't use tables just for layout or, to be more clear, don't use tables for anything but tabular data.
+Don't use tables just for layout or presentation. To be more clear, don't use tables for anything but tabular data.
 
 Semantically, use table markup when you need users to navigate rows and columns. If you were to use a list, that would severely limit anyone who may be using assistive technology. 
 
