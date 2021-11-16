@@ -55,7 +55,7 @@ The AWS Workspace client will use whatever audio device is selected in the Macâ€
 
 A better approach is to use [Loopback](https://rogueamoeba.com/loopback/) to redirect the sound from AWS Workspaces to the Zoom audio device at any time. It can also be used to gain control over the audio output of Voiceover for the purpose of screen sharing or recording video walkthroughs. Here is an example Loopback configuration:
 
-TODO add image
+![Loopback with example configuration running on macOS](images/loopback.png)
 
 A restart is required after installation before using Loopback.
 
