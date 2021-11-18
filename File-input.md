@@ -1,12 +1,14 @@
 `<input  type="file">` elements let the user choose one or more files from their device storage. Once chosen, the files can be uploaded to a server using form submission.
 
 ## Single file input
-A file input that accepts a single file is the simplest implementation. Each `<input type”file”>` should have a `<label>`. Associate the two by matching the `<label>`’s for attribute to the `<input>`’s id attribute. Additionally, the file input should include text that announces what file types are accepted by the input. Make sure to use the `accept`  attribute.
+A file input that accepts a single file is the simplest implementation. Each `<input type”file”>` should have a `<label>`. Associate the two by matching the `<label for="special-input">` attribute to the `<input id="special-input">`attribute. 
+
+Additionally, the file input should include text that announces what file types are accepted and if including a file is required. Use the `accept` and `required` attributes as needed.
 
 ### Using the USWDS file input component
-There are some shortcomings that teams have encountered when using the (USWDS file input component)[https://designsystem.digital.gov/components/file-input/]. Out of the box, the USWDS file picker component does not properly announce a selected file via a screen reader once the user selects a file. Additionally if you shift focus back to the file picker after a file is selected the state of the file picker is not announced, letting the user know that a file has already been chosen. 
+There are some shortcomings that teams have encountered when using the [USWDS file input component](https://designsystem.digital.gov/components/file-input/). Out of the box, the USWDS file picker component does not properly announce a selected file via a screen reader once the user selects a file. Additionally if you shift focus back to the file picker after a file is selected the state of the file picker is not announced, letting the user know that a file has already been chosen. 
 
-This can be solved using `aria-describedby` - see (example from EASi)[https://github.com/CMSgov/easi-app/tree/master/src/components/FileUpload]
+This can be solved using `aria-describedby` - see [example from EASi](https://github.com/CMSgov/easi-app/tree/master/src/components/FileUploa)
 
 ### Multi-file input
 A file input that accepts multiple files will need additional accessibility work. According to USWDS some users might not know how to select multiple files in a file browser or the action may be difficult on certain devices. Make sure to do user testing if you allow multiple files in the input.
