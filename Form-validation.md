@@ -1,5 +1,3 @@
-# Form validation
-
 ## When to validate?
 It’s best to validate a form on submit.
 
