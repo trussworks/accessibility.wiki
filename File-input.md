@@ -1,7 +1,7 @@
 `<input  type="file">` elements let the user choose one or more files from their device storage. Once chosen, the files can be uploaded to a server using form submission.
 
 ## Single file input
-A file input that accepts a single file is the simplest implementation. Each `<input type”file”>` should have a <label>`. Associate the two by matching the `<label>`’s for attribute to the `<input>`’s id attribute. Additionally, the file input should include text that announces what file types are accepted by the input. Make sure to use the `accept`  attribute.
+A file input that accepts a single file is the simplest implementation. Each `<input type”file”>` should have a `<label>`. Associate the two by matching the `<label>`’s for attribute to the `<input>`’s id attribute. Additionally, the file input should include text that announces what file types are accepted by the input. Make sure to use the `accept`  attribute.
 
 ### Using the USWDS file input component
 There are some shortcomings that teams have encountered when using the (USWDS file input component)[https://designsystem.digital.gov/components/file-input/]. Out of the box, the USWDS file picker component does not properly announce a selected file via a screen reader once the user selects a file. Additionally if you shift focus back to the file picker after a file is selected the state of the file picker is not announced, letting the user know that a file has already been chosen. 
