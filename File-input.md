@@ -35,5 +35,5 @@ The example below from Dropbox shows a small toast menu at the bottom of the pag
 
 Projects at truss that have used file input
 * MC-Review
-* Scylla/EASi (test)[google.com]
+* Scylla/EASi
 * MilMove
