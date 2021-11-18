@@ -17,7 +17,7 @@ It is common for single or multi-file inputs to include a drag and drop region. 
 
 The USWDS file input component below includes both a drag and drop region as well as a link to open the file picker. 
 
-[insert USWDS image]
+![USWDS file input drag and drop area](https://github.com/trussworks/accessibility/blob/master/imgs/file-input-uswds.png)
 
 ## Displaying upload states
 Beyond the functionality of the file input in HTML, there are a number of choices to make about when and how file uploads. The most simple way to handle this is to only upload the file when you submit (POST) the overall form. However, async uploading as the user adds a file is a common UI pattern.
