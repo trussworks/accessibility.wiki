@@ -31,7 +31,7 @@ Things to consider:
 
 The example below from Dropbox shows a small toast menu at the bottom of the page that takes tab focus and announces the number of files uploading and an action to view more details about the files. This toast menu pattern is common among multi-file inputs, however additional work must be done to properly focus on the menu and announce the status of the upload.
 
-[insert dropbox example]
+![Dropbox multi-file upload screen](https://github.com/trussworks/accessibility/blob/master/imgs/dropbox-multi-file-upload.png)
 
 Projects at truss that have used file input
 * MC-Review
