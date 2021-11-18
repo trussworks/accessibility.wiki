@@ -12,3 +12,6 @@ You can use this wiki to find tips and recommendations on how to make your websi
  
 [Tables](https://github.com/trussworks/accessibility/wiki/Tables)
 <br/> Covers when to use tables, how to work with complex tables and responsiveness. 
+
+[File input]
+<br/>This includes how to work with single file inputs, drag and drop, and displaying upload states
