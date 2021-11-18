@@ -1,4 +1,3 @@
-# Tables
 Use a table to let users compare and navigate to information in rows and columns. Out of the box, html almost makes tables accessible. In our experience, adding these further help:
 
 ### Use Caption
