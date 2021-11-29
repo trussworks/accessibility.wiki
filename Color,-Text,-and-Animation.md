@@ -3,8 +3,7 @@ Color, typography, and animation are often applied similarly across the applicat
 ## Color
 
 ### Color should not replace essential information
-Don’t use color as the _only_ visual means of conveying information such as errors, warnings, or success messages. There should be another indicator (such as icons and text) so that people who cannot easily distinguish colors will be able to understand the content.
-
+Color is not the only means of conveying information such as error or success states. There should be another indicator (such as icons and text) so that people who cannot easily distinguish colors will be able to understand the content. For example, a common mistake is relying solely on the user of “red” to visually communicate errors in form fields. Use multiple cues like color, icons, bold font weight, heavy border or outline, and helpful text to make sure users don’t overlook this critical information.
 
 **Make sure the foreground and background color of all text, icons, and focus indicators meet the proper contrast ratio**
 
@@ -16,7 +15,6 @@ Don’t use color as the _only_ visual means of conveying information such as er
 - Oversaturated colors, high contrast colors, or even just the shade of the color can be unsettling for users.
 - It’s best to avoid high concentrations of these types of colors.
 
-
 ## Text
 
 ### Typography should be easy to read and scalable
@@ -25,9 +23,7 @@ Don’t use color as the _only_ visual means of conveying information such as er
 - The font itself should be easy to read. Decorative fonts, small font sizes, italicized text, and all uppercase text are harder to read.
 - Larger text, shorter line lengths, taller line heights and increased letter spacing improves readability.
 
-### Content/readability
-
-Content should be concise, clear, and well organized
+### Content be concise, clear, and well organized
 
 - Content should be written using plain and simple language
 - Paragraphs should be focused on a single idea
@@ -46,3 +42,5 @@ Content should be concise, clear, and well organized
 - Parallax or motion effects, can cause some users to feel dizzy or experience vertigo due to vestibular sensitivity.
 - Constant animations or motion can also be distracting to users, especially to users who have difficulty concentrating
 - Provide controls or options to stop, pause, hide, or change the frequency of any animations or effects
+- Provide timeouts for feature interaction animations. If you must, then give the option to extend the time.
+- Check that any elements that flash on screen do so at a rate of less than 3 Hz
