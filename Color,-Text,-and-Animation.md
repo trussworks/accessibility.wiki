@@ -23,7 +23,7 @@ Color is not the only means of conveying information such as error or success st
 - The font itself should be easy to read. Decorative fonts, small font sizes, italicized text, and all uppercase text are harder to read.
 - Larger text, shorter line lengths, taller line heights and increased letter spacing improves readability.
 
-### Content be concise, clear, and well organized
+### Content should be concise, clear, and well organized
 
 - Content should be written using plain and simple language
 - Paragraphs should be focused on a single idea
