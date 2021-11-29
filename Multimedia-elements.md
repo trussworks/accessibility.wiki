@@ -1,6 +1,4 @@
-# Multimedia elements
-
-## General guidelines
+# General guidelines
 - All multimedia should be tagged (alt text, captions, audio descriptions, etc).
 - Avoid autoplay. Instead, provide controls or options to start, pause or disable video and audio.
 
