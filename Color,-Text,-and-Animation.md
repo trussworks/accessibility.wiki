@@ -1,4 +1,3 @@
-# Color, Text, and Animation
 Color, typography, and animation are often applied similarly across the application, perhaps in a shared design system. Ensure that accessibility is taken into consideration early to make it easier to use good patterns.
 
 ## Color
