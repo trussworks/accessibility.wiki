@@ -8,6 +8,7 @@ Color is not the only means of conveying information such as error or success st
 **Make sure the foreground and background color of all text, icons, and focus indicators meet the proper contrast ratio**
 
 - Assess your application color palette. The contrast ratio between texts and background should be at least 4.5:1 according to the WCAG.
+- Be sure to check your link and hover text colors as well.
 - If your font size is at least 24px or 19px bold, the minimum decreases to 3:1.
 
 **Don’t use overly saturated or high contrast colors**
@@ -38,9 +39,9 @@ Color is not the only means of conveying information such as error or success st
 
 **Understand why you are using animation and effects and how to design them safely**
 
-- Fast flashing effects (defined as flashing more than three times a second) or high-intensity effects and patterns can cause seizures, known as ‘photosensitive epilepsy.
-- Parallax or motion effects, can cause some users to feel dizzy or experience vertigo due to vestibular sensitivity.
-- Constant animations or motion can also be distracting to users, especially to users who have difficulty concentrating
-- Provide controls or options to stop, pause, hide, or change the frequency of any animations or effects
+- Check that any elements that flash on screen, including sidebars that might open and close quickly, do so at a rate of less than 3 Hz. Fast flashing effects (defined as flashing more than three times a second) or high-intensity effects and patterns can cause seizures, known as photosensitive epilepsy.
+- Avoid parallax or motion effects, can cause some users to feel dizzy or experience vertigo due to vestibular sensitivity.
+- Keep in mind that constant animations or motion can also be distracting to users, especially to users who have difficulty concentrating.
+- Provide controls or options to stop, pause, hide, or change the frequency of any animations or effects.
 - Provide timeouts for feature interaction animations. If you must, then give the option to extend the time.
-- Check that any elements that flash on screen do so at a rate of less than 3 Hz
+- Ensure that the application still makes sense with CSS turned off (particularly if you are heavily using CSS to position and move elements)
