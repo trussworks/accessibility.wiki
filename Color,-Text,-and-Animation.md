@@ -2,8 +2,9 @@ Color, typography, and animation are often applied similarly across the applicat
 
 ## Color
 
-**Color should not replace essential information**
+### Color should not replace essential information
 Don’t use color as the _only_ visual means of conveying information such as errors, warnings, or success messages. There should be another indicator (such as icons and text) so that people who cannot easily distinguish colors will be able to understand the content.
+
 
 **Make sure the foreground and background color of all text, icons, and focus indicators meet the proper contrast ratio**
 
@@ -16,13 +17,25 @@ Don’t use color as the _only_ visual means of conveying information such as er
 - It’s best to avoid high concentrations of these types of colors.
 
 
-## Typography
+## Text
 
-**Typography should be easy to read and scalable**
+### Typography should be easy to read and scalable
 
 - Font sizes should be responsive and the design should allow for users to zoom without causing readability issues.
 - The font itself should be easy to read. Decorative fonts, small font sizes, italicized text, and all uppercase text are harder to read.
 - Larger text, shorter line lengths, taller line heights and increased letter spacing improves readability.
+
+### Content/readability
+
+Content should be concise, clear, and well organized
+
+- Content should be written using plain and simple language
+- Paragraphs should be focused on a single idea
+- Ideal line length should between 45 and 75 characters
+- Breaking up content with headings, lists, or images give mental breaks to readers
+- Use headings to logically group and summarize information
+- Be consistent with placement and labeling
+- Interactive components should have meaningful labels (e.g. buttons, menus, links)
 
 
 ## Animation and effects
