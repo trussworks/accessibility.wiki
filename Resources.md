@@ -1,0 +1,8 @@
+- [Intro to Accessibility OTT, Dec 2019](https://docs.google.com/presentation/d/1Itmkkj2OHX2JuA58aFR7Uj77EDw9Wz0Mt5EgLivK_a4/) 🔒
+- [18F Accessibility Guide](https://accessibility.18f.gov)
+- [Accessibility for teams](https://accessibility.digital.gov/)
+- [Mozilla Accessibility Learn Web Development Documentation](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
+- [7 things every designer needs to know about accessibility](https://medium.com/salesforce-ux/7-things-every-designer-needs-to-know-about-accessibility-64f105f0881b)
+- [Designing for Accessibility and Inclusion](https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/)
+- [VOX accessibility guidelines](http://accessibility.voxmedia.com/)
+- [plainlanguage.gov](https://www.plainlanguage.gov/)
