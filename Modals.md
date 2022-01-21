@@ -63,4 +63,4 @@ For alerts that ask for a user to confirm that an irreversible action should be 
 
 ## Further Reading
 
-[WAI-ARIA Authoring Practices 3.2: Alert](https://www.w3.org/TR/wai-aria-practices-1.1/#alertdialog)
+[WAI-ARIA Authoring Practices 1.1: Alert](https://www.w3.org/TR/wai-aria-practices-1.1/#alertdialog)
