@@ -55,7 +55,7 @@ The modal dialog box must:
 
 [WAI-ARIA Authoring Practices 1.1: Dialog (Modal)](https://www.w3.org/TR/wai-aria-practices-1.1/#dialog_modal)
 
-## Alert
+# Alert
 
 An alert is a simplified type of Modal that a user can only interact with by confirming or closing. In most cases, it’s better to handle notifying users using less intrusive means.
 
