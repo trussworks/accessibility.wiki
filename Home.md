@@ -13,7 +13,7 @@ You can use this wiki to find tips and recommendations on how to make your websi
 [Form validation](https://github.com/trussworks/accessibility/wiki/Form-validation)
 <br/>This includes when to validate and making error messages accessible
 
-[Modal](https://github.com/trussworks/accessibility/wiki/Modals)
+[Modals](https://github.com/trussworks/accessibility/wiki/Modals)
 <br/>This includes opening/closing modals, keyboard trapping, and important markup
 
 [Multimedia elements](https://github.com/trussworks/accessibility/wiki/Multimedia-elements)
