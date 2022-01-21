@@ -46,9 +46,10 @@ The modal dialog box must:
 * can be operable with a keyboard (allows the ESC key to close the dialogue)
 * return focus to last focused element on close
 
-## Projects at Truss that have used modals
-EASi
-MC-Review
+## Projects at Truss that have used accessible modals
+
+* EASi
+* MC-Review
 
 ## Further Reading
 
