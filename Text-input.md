@@ -1,4 +1,3 @@
-# Text input
 A text input allows users to enter any combination of letters, numbers, or symbols.
 
 ## When to use:
