@@ -1,14 +1,46 @@
-# Browser’s built in tools
+### Color checkers
+Interactive online color contrast checker for foreground and background ratios.
+
+- [Color contrast checker](https://webaim.org/resources/contrastchecker/) 
+- [Link contrast checker](https://webaim.org/resources/linkcontrastchecker/)
+
+
+### Browser’s built in tools
 Modern versions of major browsers have their own accessibility tools built into their developer tools. For more information, see the documentation for the tools available in your preferred browser.
 
-[Chrome Lighthouse](https://developers.google.com/web/tools/lighthouse)
+- [Chrome Lighthouse](https://developers.google.com/web/tools/lighthouse)
+- [Firefox a11y intespector](https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector)
 
-[Firefox a11y intespector](https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector)
+### 3rd party accessibility checkers and browser extensions
+Browser extensions evaluate the accessibility of a web page and shows results using icons and indicators, embedded onto the original page.
 
+- [AXE](https://www.deque.com/axe/)
+- [Wave](https://wave.webaim.org/extension/)
+- [MS Accessibility insights](https://accessibilityinsights.io)
 
-- [AXE browser extension](https://www.deque.com/axe/) - in browser accessibility testing
+### Code validators
+Code validators help ensure that the code is semantically correct. You can point it to a url, upload a file or paste code straight into it to validate.
+
+- [W3C HTML validator](https://validator.w3.org)
+- [W3C CSS validator](http://jigsaw.w3.org/css-validator/)
+- [HTML_CodeSniffer (browser bookmarklet)](https://squizlabs.github.io/HTML_CodeSniffer/)
+
+### Automated testing
+These tools automatically test when you merge code and flags up issues.
+- [Pa11y](https://pa11y.org)
+- [Axe dev tools](https://www.deque.com/axe/devtools/)
 - [A11y storybook add-on](https://github.com/storybookjs/storybook/tree/next/addons/a11y) - React accessibility testing in Storybook
-- [Chrome Lighthouse (accessibility report)](https://developers.google.com/web/tools/lighthouse) - Accessibility audit in Chrome DevTools
-- [HTML_CodeSniffer (browser bookmarklet)](https://squizlabs.github.io/HTML_CodeSniffer/) - Accessibility Auditor Bookmarket
-- [Color contrast checker](https://webaim.org/resources/contrastchecker/) - Interactive online color contrast checker for foreground and background ratios
-- [How to allow full keyboard navigation in Mac OS browsers](https://www.a11yproject.com/posts/2017-12-29-macos-browser-keyboard-navigation/) - By default, Apple computers have an operating system (OS) level setting that limits the Tab key to "Text boxes and lists only". This guide shows how to change it.
+
+
+### Assistive technologies
+
+- [NVDA (Windows)](https://www.nvaccess.org/download/)
+- [JAWS (Windows)](https://www.freedomscientific.com/products/software/jaws/)
+- [VoiceOver(Mac)](https://support.apple.com/en-gb/guide/voiceover/vo2682/mac)
+- [Mac OS Zoom screen magnifier](https://support.apple.com/en-bn/guide/mac-help/mh40579/mac)
+- [Dragon speech recognition](https://www.nuance.com/dragon.html)
+
+
+### Useful guides
+
+[How to allow full keyboard navigation in Mac OS browsers](https://www.a11yproject.com/posts/2017-12-29-macos-browser-keyboard-navigation/) - By default, Apple computers have an operating system (OS) level setting that limits the Tab key to "Text boxes and lists only". This guide shows how to change it.
