@@ -2,6 +2,7 @@
 Modern versions of major browsers have their own accessibility tools built into their developer tools. For more information, see the documentation for the tools available in your preferred browser.
 
 [Chrome Lighthouse](https://developers.google.com/web/tools/lighthouse)
+
 [Firefox a11y intespector](https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector)
 
 
