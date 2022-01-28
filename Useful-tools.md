@@ -28,6 +28,12 @@ Code validators help ensure that the code is semantically correct. You can point
 ### Automated testing
 These tools automatically test when you merge code and flags up issues.
 - [Pa11y](https://pa11y.org)
+    - Pa11y is a tool that makes a web request and evalutates the loaded page across a number of mechanical accessibility rules. It can alert on poor-contrast elements on the page, and ARIA or HTML spec violations that might affect screen readers. 
+    - There are a variety of ways to run pa11y in CI, which of course is ideal for automated tools like this. We have experience on multiple projects with using [Cypress Audit](https://github.com/mfrachet/cypress-audit)
+- [Cypress Audit](https://github.com/mfrachet/cypress-audit)
+    - Cypress Audit is a [Cypress](https://www.cypress.io) plugin that makes it easy to run Pa11y (and Lighthouse) from inside a Cypress test.
+    - This means that logging in to your app and configuring pages to have live data on them can be done using Cypress, a tool purpose built for interacting with apps, and pa11y just needs to be brought in for the accessibility evaluation. 
+    - `cy.pa11y()` makes a separate request to the current page loaded in your cypress test and runs its evaluation against it. 
 - [Axe dev tools](https://www.deque.com/axe/devtools/)
 - [A11y storybook add-on](https://github.com/storybookjs/storybook/tree/next/addons/a11y) - React accessibility testing in Storybook
 
