@@ -33,7 +33,7 @@ This content is added using the `<video />` tag.
 ### Provide transcripts or subtitles
 
 - Video should have transcripts or subtitles so people can review the material in the best way that suits their needs.
-- Transcripts should include descriptions, not exclusively dialog/narration. This is particularly important for blink folks, who might make use of the transcript to make sure they didn’t miss anything by only taking in auditory information.
+- Transcripts should include descriptions, not exclusively dialog/narration. This is particularly important for blind folks, who might make use of the transcript to make sure they didn’t miss anything by only taking in auditory information.
 
 
 ## Audio content
