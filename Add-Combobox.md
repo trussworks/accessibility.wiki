@@ -15,6 +15,7 @@ A single select that is filterable or includes autocomplete
 ![image5](https://user-images.githubusercontent.com/10750442/154581087-e295c7d7-6569-46fe-b526-1c53ce2e70c9.gif)
 
 A search textbox that auto populates results in a popover (rather than a list or table on the page), usually to save on screen real estate.
+
 ![image1](https://user-images.githubusercontent.com/10750442/154581203-dd966c90-ae09-422f-8fd7-7b2ec6bd494a.gif)
 
 ## Requirements
