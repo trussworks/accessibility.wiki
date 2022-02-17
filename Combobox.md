@@ -1,4 +1,3 @@
-# Combobox
 Use a combobox when you want to allow the user to select from a list of many options. 
 
 This is specifically for cases where `<input type=’checkbox’  />`,  `<input type=’radio’  />, or `<select>` are not enough. One way you know you have reached the limitation of these other elements is when navigating the list of options is difficult because there are too many items in the list, or the items are structured in such a way that it will be challenging to select items on the list without excessive scrolling or keyboard navigation. 
