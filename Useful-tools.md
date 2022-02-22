@@ -1,10 +1,3 @@
-### Color checkers
-Interactive online color contrast checker for foreground and background ratios.
-
-- [Color contrast checker](https://webaim.org/resources/contrastchecker/) 
-- [Link contrast checker](https://webaim.org/resources/linkcontrastchecker/)
-
-
 ### Accessibility Tree Viewers
 The accessibility tree is based on the DOM and is the data model that assistive tech (such as screen readers) uses to interact with the page.
 
@@ -20,6 +13,12 @@ Browser extensions evaluate the accessibility of a web page and shows results us
 - [AXE](https://www.deque.com/axe/)
 - [Wave](https://wave.webaim.org/extension/)
 - [MS Accessibility insights](https://accessibilityinsights.io)
+
+### Color checkers
+Interactive online color contrast checker for foreground and background ratios.
+
+- [Color contrast checker](https://webaim.org/resources/contrastchecker/) 
+- [Link contrast checker](https://webaim.org/resources/linkcontrastchecker/)
 
 ### Code validators
 Code validators help ensure that the code is semantically correct. You can point it to a url, upload a file or paste code straight into it to validate.
