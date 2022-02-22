@@ -5,11 +5,14 @@ Interactive online color contrast checker for foreground and background ratios.
 - [Link contrast checker](https://webaim.org/resources/linkcontrastchecker/)
 
 
-### Browser’s built in tools
-Modern versions of major browsers have their own accessibility tools built into their developer tools. For more information, see the documentation for the tools available in your preferred browser.
+### Accessibility Tree Viewers
+The accessibility tree is based on the DOM and is the data model that assistive tech (such as screen readers) uses to interact with the page.
 
+- [Firefox accessibility inspector](https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector)
+- [Full accessibility tree in Chrome dev tools](https://developer.chrome.com/blog/full-accessibility-tree/) 
+
+### Browser accessibility checkers
 - [Chrome Lighthouse](https://developers.google.com/web/tools/lighthouse)
-- [Firefox a11y intespector](https://developer.mozilla.org/en-US/docs/Tools/Accessibility_inspector)
 
 ### 3rd party accessibility checkers and browser extensions
 Browser extensions evaluate the accessibility of a web page and shows results using icons and indicators, embedded onto the original page.
