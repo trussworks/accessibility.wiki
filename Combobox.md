@@ -1,6 +1,6 @@
 Use a combobox when you want to allow the user to select from a list of many options. 
 
-This is specifically for cases where `<input type=’checkbox’  />`,  `<input type=’radio’  />, or `<select>` are not enough. One way you know you have reached the limitation of these other elements is when navigating the list of options is difficult because there are too many items in the list, or the items are structured in such a way that it will be challenging to select items on the list without excessive scrolling or keyboard navigation. 
+This is specifically for cases where `<input type=’checkbox’  />`,  `<input type=’radio’  />`, or `<select>` are not enough. One way you know you have reached the limitation of these other elements is when navigating the list of options is difficult because there are too many items in the list, or the items are structured in such a way that it will be challenging to select items on the list without excessive scrolling or keyboard navigation. 
 
 At its most basic, `role="combobox"` is used for a composite widget. It includes a text input used _in combination_ with an associated popup that helps a user set the text input value.  The popup can display the options in any number of ways. The available accessible roles for the popover element include listbox, grid,  tree, dialog.
 
