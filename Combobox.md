@@ -2,7 +2,9 @@ Use a combobox when you want to allow the user to select from a list of many opt
 
 This is specifically for cases where `<input type=’checkbox’  />`,  `<input type=’radio’  />`, or `<select>` are not enough. One way you know you have reached the limitation of these other elements is when navigating the list of options is difficult because there are too many items in the list, or the items are structured in such a way that it will be challenging to select items on the list without excessive scrolling or keyboard navigation. 
 
-At its most basic, `role="combobox"` is used for a composite widget. It includes a text input used _in combination_ with an associated popup that helps a user set the text input value.  The popup can display the options in any number of ways. The available accessible roles for the popover element include listbox, grid,  tree, dialog.
+At its most basic, `role="combobox"` is used for a composite widget. It includes a text input used _in combination_ with an associated popup that helps a user set the text input value.  The popup can display the options in any number of ways. The available accessible roles for the popover element include listbox, grid,  tree, dialog. 
+
+The expected behavior for a combobox is directly related to which implementation is used. A popover that is a simple list may be interacted with differently than a grid. The same can be said for a combobox that has filtering or autocomplete and one that doesn't. Consider this as you write your accessibility requirements. 
 
 ## Common use cases for combobox on Truss projects:
 A multiselect
@@ -17,23 +19,27 @@ A search textbox that auto populates results in a popover (rather than a list or
 
 ![image1](https://user-images.githubusercontent.com/10750442/154581203-dd966c90-ae09-422f-8fd7-7b2ec6bd494a.gif)
 
-## Requirements
-### Opening the Combobox
+## Requirements for a Combobox with a list
 
-The combobox can be opened by navigating to the textbox and hitting the ‘Down’ key, or by pressing  ‘Enter’. When the popup associated with a combobox opens, the focus should generally be set to the first element in the popover list. 
-Closing the Combobox
+### Expanding the list
 
-The combobox should contain a visible button element that will close the popover such as an ‘X’. The combobox popover is closed by clicking the ‘X’ element, tabbing to focus the ‘X’ element with the keyboard and hitting ‘Enter’, or hitting the ‘Escape’ key. After the popover closes, the text input should be focused.
+The combobox popover can be expanded by hitting the ‘Down’ key, or by pressing ‘Enter’. When the popup associated with a combobox opens, the focus should generally be set to the first element in the popover.
 
-### Navigating the combobox popover list
+### Closing the list
+
+The combobox should contain a visible button element that will close the popover, such as an ‘X’. The combobox popover is closed by clicking the ‘X’ element, tabbing to focus the ‘X’ element with the keyboard and hitting ‘Enter'. The list can also be closed by hitting the ‘Escape’ key at any time. After the popover closes, the text input should be focused.
+
+### Navigating the list
 * List items can be selected by click or by pressing ‘Enter’ or ‘Tab’.  If the user tries to select an item that is already selected, that entry will be unselected. 
 * List items that are already selected must have a visual cue and be called out in the screen reader. They should stand out in the list. 
-* List items have focus and should be highlighted visually and in screen reader as well. That means there are at least two types of cue in the popover list,  both “this item is selected” and “this item is highlighted”. 
+* List items that have focus and should be highlighted visually and in screen reader as well. That means there are at least two types of cue in the popover list,  both “this item is currently selected” and “this item is active”. 
 * List items can be navigated through by scrolling or by using the up and down arrow keys.
 * If using a multi-select, selected items should be focusable using the left and right arrows. Backspace should remove selected items from the list.
 
-### Search and filtering (if relevant)
-* If the number of items in your list can change (due to some kind of filtering), make sure there is a way to find the total remaining count of the list by screenreader
+### Search or filtering
+_Note: Adding filtering makes this component much more complex. Make sure you test your filtering with users, including cases where no items are found._
+
+* If the number of items in your list can change, make sure there is a way to find the total remaining count of the list by screenreader
 * If the number of items in the list could be zero, with no items remaining, make sure that is announced
 * When you have a list that may change dynamically (due to search or filtering), you may have to do some extra JS work to manually reset focus.
    * For example, if there are no items in the list, what should be focused?
@@ -60,7 +66,7 @@ Depending on the usage of the combobox you may also have aria attributes like `a
 
 ## QA example script
 
-The following checklist can be used during development or QA to ensure that a dialog satisfies the baseline accessibility requirements.
+The following example checklist could be used during development or QA.
 
 ### The combobox text input must:
 * Inform the user the purpose of the input via properly associating a label
@@ -101,6 +107,9 @@ React-uswds - has combobox
 
 [USWDS combobox component](https://designsystem.digital.gov/components/combo-box/)
 This is an example of a combobox that also has a screenreader-only select element above it in the DOM to mock similar behavior.
+
+ 
+Sarah Highley has two interesting long form articles called ["select your poison"](https://sarahmhigley.com/writing/select-your-poison/) The articles also have associated github repos with example code and keyboard interaction guidelines as well. For example, see the [multiselect combobox](https://github.com/microsoft/sonder-ui/tree/master/src/components/multiselect) example. 
 
 
 ## Code Example
