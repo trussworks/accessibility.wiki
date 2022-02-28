@@ -7,7 +7,7 @@ You can use this wiki to find tips and recommendations on how to make your websi
 The wiki is the location that the Truss accessibility guild is documenting component level a11y focused implementation suggestions. The wiki is organized by component and sections loosely uses the template provided below.
 
 ### Choosing a component
-We’ve created a Miro board that has a list of all the components in USWDS. This has been our starting point, mainly because a majority of our projects are using USWDS as the basis for our design systems. However this Miro board can be added to as different projects find/use components outside of that system. 
+We’ve created a [Miro board](https://miro.com/app/board/o9J_lyRP_es=/) that has a list of all the components in USWDS. This has been our starting point, mainly because a majority of our projects are using USWDS as the basis for our design systems. However this Miro board can be added to as different projects find/use components outside of that system. 
 
 Typically we choose a component that more than one Truss project has experience implementing. Once a component is chosen, the group will choose a pair to collaborate on writing up the documentation.
  
