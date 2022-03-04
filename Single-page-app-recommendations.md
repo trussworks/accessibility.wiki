@@ -113,11 +113,9 @@ The single page application must:
 
 ## Further Reading
 
-A11y recommendation for single page applications
-https://a11y-guidelines.orange.com/en/articles/single-page-app/
+A11y recommendation for single page applications: https://a11y-guidelines.orange.com/en/articles/single-page-app/
 
-Page titles and A11y in Single Page Applications
-https://dev.to/s_aitchison/page-titles-and-a11y-in-single-page-applications-esp-react-vue-4ok8
+Page titles and A11y in Single Page Applications: https://dev.to/s_aitchison/page-titles-and-a11y-in-single-page-applications-esp-react-vue-4ok8
 
 Handling focus on route change in React: https://www.upyoura11y.com/handling-focus/
 
