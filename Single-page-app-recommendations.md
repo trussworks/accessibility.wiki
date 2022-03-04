@@ -119,19 +119,14 @@ https://a11y-guidelines.orange.com/en/articles/single-page-app/
 Page titles and A11y in Single Page Applications
 https://dev.to/s_aitchison/page-titles-and-a11y-in-single-page-applications-esp-react-vue-4ok8
 
-Handling focus on route change in React
-https://www.upyoura11y.com/handling-focus/
+Handling focus on route change in React: https://www.upyoura11y.com/handling-focus/
 
-Handling page titles in React
-https://www.upyoura11y.com/page-titles/
+Handling page titles in React: https://www.upyoura11y.com/page-titles/
 
-Various ways to implement LIVE regions
-https://www.scottohara.me/blog/2022/02/05/are-we-live.html
+Various ways to implement LIVE regions: https://www.scottohara.me/blog/2022/02/05/are-we-live.html
 
-The aria-live attribute and role alert
-https://a11y-guidelines.orange.com/en/articles/aria-live-alert/
+The aria-live attribute and role alert: https://a11y-guidelines.orange.com/en/articles/aria-live-alert/
 
-Accessible routing in React
-​​https://timwright.org/blog/2019/03/23/accessible-routing-in-react/
+Accessible routing in React: ​​https://timwright.org/blog/2019/03/23/accessible-routing-in-react/
 
 
