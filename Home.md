@@ -12,12 +12,15 @@ We’ve created a [Miro board](https://miro.com/app/board/o9J_lyRP_es=/) that ha
 Typically we choose a component that more than one Truss project has experience implementing. Once a component is chosen, the group will choose a pair to collaborate on writing up the documentation.
  
 ### Pairing on documentation
-The pair chosen to document the component will decide how they’d like to work together. One approach is that one person will take a first pass at the draft and then tag the pair in for feedback or edits. Another approach is to write up the documentation together during a pairing session. 
+The pair chosen to document the component will decide how they’d like to work together. One approach is that one person will take a first pass at the draft and then tag the pair in for feedback or edits. Another approach is to write up the documentation together during a pairing session.
+
+[This template](https://github.com/trussworks/accessibility/wiki/Example-Component-Documentation) can be used as a starting point.
 
 Additionally, feel free to post that we are starting documentation on a new component in a few different channels (#app-eng, #design-research, #product) to see if others outside of the groups would like to contribute any knowledge as well.
 
 Typically we will use the time between guild meetups to write the first draft. After the initial draft is written by the pair they will bring it back to the guild group for final review.
-Final review and posting
+
+### Final review and posting
 Once the initial draft is complete the pair working on the component will bring it to the wiki group for final feedback. We typically present the writeup during the working group session and others are able to leave comments or make changes in real time. 
 
 Once those changes are incorporated someone from the pair will post the documentation to the wiki.
