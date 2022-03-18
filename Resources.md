@@ -6,7 +6,7 @@
 - [plainlanguage.gov](https://www.plainlanguage.gov/)
 - [ADA guidance around accessibility](https://beta.ada.gov/web-guidance/)
 
-## Other
+### Other
 - [Mozilla Learn Accessibility - Learn web development documentation](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
 - [VOX accessibility guidelines](http://accessibility.voxmedia.com/)
 
