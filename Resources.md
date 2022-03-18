@@ -1,4 +1,4 @@
-- [[Truss internal] Intro to Accessibility OTT, Dec 2019](https://docs.google.com/presentation/d/1Itmkkj2OHX2JuA58aFR7Uj77EDw9Wz0Mt5EgLivK_a4/) 🔒
+- [Intro to Accessibility OTT, Dec 2019](https://docs.google.com/presentation/d/1Itmkkj2OHX2JuA58aFR7Uj77EDw9Wz0Mt5EgLivK_a4/) 🔒
 - [18F Accessibility Guide](https://accessibility.18f.gov)
 - [Accessibility for teams - accessibility.digital.gov](https://accessibility.digital.gov/)
 - [Mozilla Learn Accessibility  - Learn Web Development Documentation](https://developer.mozilla.org/en-US/docs/Learn/Accessibility)
