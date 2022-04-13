@@ -9,7 +9,7 @@ This is where important ARIA attributes or other HTML markup should be listed.
 ## QA example script
 In this section, describe the behavior a person can use to determine if the component is implemented correctly.
 
-## Projects that have used a step indicator
+## Projects that have used a this component
 List (and link to, if possible) Truss projects that have used this component
 
 ## Further Reading
