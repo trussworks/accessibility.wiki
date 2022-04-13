@@ -1,4 +1,4 @@
-Showing a process to a user can be displayed in various ways, including progress bars, process lists, and step indicators. A process list communicates to a user the steps or stages of important instructions or processes. A step indicator communicates progress in a multi-step process.
+Showing a process to a user can be displayed in various ways, including process lists and step indicators. A process list communicates to a user the steps or stages of important instructions or processes. A step indicator communicates progress in a multi-step process.
 
 ## Component: Process list (content tbd)
 
