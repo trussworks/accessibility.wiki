@@ -32,6 +32,8 @@ Use a step indicator to communicate where a user is within a multi-step process.
 
 ### Headings
 
+![Screen_Shot_2022-04-14_at_11_10_12_AM](https://user-images.githubusercontent.com/13249580/164111083-9345a560-1f93-4f93-bb74-2dbb0757b082.png)
+
 Step indicator includes a heading. Don’t use the step indicator heading as the page heading, as it is part of the component, and the page heading should lie outside of the component.
 
 Making the page heading (outside of the component) accessible
