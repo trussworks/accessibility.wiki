@@ -1,6 +1,6 @@
 # Overview
 
-Showing a linear process to a user can be displayed in various ways including step indicators. A progress indicator communicates to a user the steps or stages of important instructions or processes in addition to what parts of the process was completed.
+Showing a linear process to a user can be displayed in various ways including step indicators. A progress indicator communicates to a user the steps or stages of important instructions or processes in addition to what parts of the process were completed.
 
 Some examples include:
  
