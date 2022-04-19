@@ -1,6 +1,6 @@
 # Overview
 
-A progress indicator communicates to a user the steps or stages of important instructions or processes in addition to what parts of the process were completed.
+Sometimes it's helpful to show a user their progress in a linear process. A progress indicator communicates to a user the steps or stages of important instructions or processes in addition to what parts of the process were completed.
 
 Some examples include:
  
