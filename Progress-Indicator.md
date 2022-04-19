@@ -1,12 +1,18 @@
-Showing a process to a user can be displayed in various ways, including process lists and step indicators. A process list communicates to a user the steps or stages of important instructions or processes. A step indicator communicates progress in a multi-step process.
+Showing a linear process to a user can be displayed in various ways including step indicators. A progress indicator communicates to a user the steps or stages of important instructions or processes in addition to what parts of the process was completed.
 
-## Component: Process list (content tbd)
+Some examples include:
+ 
+<img width="659" alt="image" src="https://user-images.githubusercontent.com/13249580/164112964-5fd8051e-2945-4aed-83df-db80092a8d90.png">
 
-[USWDS Process list](https://designsystem.digital.gov/components/process-list/)
+(source: [Progress Trackers in UX Design](https://uxplanet.org/progress-trackers-in-ux-design-4319cef1c600))
 
-[react-uswds Process list](https://github.com/trussworks/react-uswds/tree/main/src/components/ProcessList)
+and 
 
-## Component: Step indicator
+<img width="764" alt="image" src="https://user-images.githubusercontent.com/13249580/164113190-348b146a-232a-402c-bead-bdba8c494a3b.png">
+
+(source: [Semantic UI Docs](https://semantic-ui.com/elements/step.html))
+
+## USWDS Component: Step indicator
 
 [USWDS Step indicator](https://designsystem.digital.gov/components/step-indicator/)
 
