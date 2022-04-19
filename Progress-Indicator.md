@@ -2,6 +2,8 @@ Showing a linear process to a user can be displayed in various ways including st
 
 Some examples include:
  
+<img width="695" alt="image" src="https://user-images.githubusercontent.com/13249580/164113754-c2075a5f-4d32-44a2-af04-931b2660cbcb.png">
+
 <img width="659" alt="image" src="https://user-images.githubusercontent.com/13249580/164112964-5fd8051e-2945-4aed-83df-db80092a8d90.png">
 
 (source: [Progress Trackers in UX Design](https://uxplanet.org/progress-trackers-in-ux-design-4319cef1c600))
