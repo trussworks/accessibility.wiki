@@ -11,8 +11,10 @@ Especially if your project is not at its very start, there is likely a lot of wo
 ### Team has access to technology for testing
 
 * **Good:** Team has access to a screen reader and tries out keyboard navigation 
-* **Better:** Team has access to the specific assistive tech identified in the accessibility target
-* **Best**: Team has access to the specific assistive tech identified in the accessibility target  
+* **Better:** Team has access to the specific assistive tech identified in the [accessibility target
+](https://github.com/trussworks/accessibility/blob/main/sample_a11y_target_DR.md)
+* **Best**: Team has access to the specific assistive tech identified in the [accessibility target
+](https://github.com/trussworks/accessibility/blob/main/sample_a11y_target_DR.md)  
 
 When most folks hear about accessibility testing, their first instinct is to go find an automated check tool to look through their code to make sure it is meeting the WCAG criteria. Unfortunately, automated checks can’t even catch half of the issues that are going to cause problems for assistive tech users. The UK government conducted [a study in 2017](https://accessibility.blog.gov.uk/2017/02/24/what-we-found-when-we-tested-tools-on-the-worlds-least-accessible-webpage/) testing the most popular automated testing tools, which found even the best ones only picked up about 40% of the issues. While that was some time ago and surely these tools have made some strides since, they still can’t be all you count on.
 
