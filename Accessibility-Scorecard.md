@@ -81,6 +81,8 @@ For example if your product is a mobile app for iOS, we would recommend your bes
 
 In an ideal world, you build something that works perfectly across all assistive technology, but it is more realistic to pick a set to start with and once you reach your goals there, take that edge and declare it the center, expand 100% support to the next set of assistive tech target.
 
+Consider setting this target as a [decision record](https://github.com/trussworks/accessibility/blob/main/sample_a11y_target_DR.md) on your team.
+
 
 ### Planning  
 
@@ -90,7 +92,7 @@ In an ideal world, you build something that works perfectly across all assistive
 
 It’s possible you are starting to think about accessibility when a lot of code has been written, designs delivered, and tickets accepted. It is ideal to start your process on day one with accessibility in mind, but it’s important to remember that it’s never too late, and it is still worth it to determine a path to meet compliance on the long term, even if you are not there yet.
 
-If you’re just starting out, make sure to identify accessibility targets and determine processes to meet them as you go. Some things we do on our team include accessibility testing instructions in pull request templates and ticket acceptance criteria, using color contrast checkers in the design phase, and ask questions about how a feature might behave in assistive technology environments at the ideation level. 
+If you’re just starting out, make sure to identify accessibility targets and determine processes to meet them as you go. Some things we do on our team include accessibility testing instructions in [pull request templates](https://github.com/trussworks/accessibility/blob/main/SAMPLE_PR_TEMPLATE.md) and ticket acceptance criteria, using color contrast checkers in the design phase, and ask questions about how a feature might behave in assistive technology environments at the ideation level. You might summarize these for your team in a [decision record](https://github.com/trussworks/accessibility/blob/main/sample_a11y_methods_DR.md).
 
 If you are further along, identify how you can prevent further accessibility tech debt. You’ll likely need to take inventory of the issues you currently have and make sure you are documenting them in your backlog, and addressing them as you go. Maybe you dedicate a couple sprints to it after enough people on the team have completed some education about accessibility. 
 
@@ -103,7 +105,7 @@ It can be helpful to track accessibility issues in a spreadsheet, and prioritize
 * **Better:** CI is configured to check for accessibility issues
 * **Best**: Story acceptance includes manual accessibility testing 
 
-At the base level, a project team should be going through a few accessibility centered acceptance criteria on a pull request in order for it to merge, especially if it is for new functionality or a new component. Our accessibility wiki includes a [PR template](https://github.com/trussworks/accessibility/blob/master/SAMPLE_PR_TEMPLATE.md) that many of our projects use as a starting point, and then adapt to our individualized accessibility targets.
+At the base level, a project team should be going through a few accessibility centered acceptance criteria on a pull request in order for it to merge, especially if it is for new functionality or a new component. Our accessibility wiki includes a [PR template](https://github.com/trussworks/accessibility/blob/main/SAMPLE_PR_TEMPLATE.md) that many of our projects use as a starting point, and then adapt to our individualized accessibility targets.
 <br><br>
 <img width="600" alt="part of a developer checklist" src="https://user-images.githubusercontent.com/59394696/213533443-41eb5173-1a19-47b3-b2c3-59dfdc085591.png">
 <br><br>
